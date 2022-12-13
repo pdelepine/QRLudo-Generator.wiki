@@ -1,4 +1,4 @@
-## Nombre d'activité différentes : 
+## Nombre d'activité différentes 
 * QR Unique
 * QR Multiple
 * Exercice QR Code
