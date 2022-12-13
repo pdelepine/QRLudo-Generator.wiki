@@ -7,21 +7,8 @@
     * Question à choix multiple
 * Serious Game
 
-## Librairie externe
-* "bootstrap": "^5.1.1",
-* "electron-debug": "^3.2.0",
-* "electron-settings": "^4.0.2",
-* "electron-store": "^8.0.0",
-* "file-saver": "^2.0.5",
-* "google-auth-library": "^7.9.1",
-* "googleapis": "^85.0.0",
-* "howler": "^2.1.1",
-* "jquery": "^3.4.1",
-* "jquery-qrcode": "^1.0.0",
-* "log4js": "^6.3.0",
-* "node-gtts": "^2.0.2",
-* "piexifjs": "^1.0.3",
-* "popper.js": "^1.14.4",
-* "qrious": "^4.0.2",
-* "request": "^2.88.0",
-* "zlib": "^1.0.5"
+## Fonctionnalités
+- Générer une image de QR code, pouvoir changer la couleur du QR code
+- Sauvegarder l'image de QR code sur l'ordinateur. Dans les données de l'image est sauvegardé un json décrivant le QR code pour pouvoir l'importer.
+- Importer un QR code déjà enregistré pour le modifier
+- Lire un texte écrit dans les cases du formulaire
